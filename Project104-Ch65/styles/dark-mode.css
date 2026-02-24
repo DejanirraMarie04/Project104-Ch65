@@ -1,0 +1,75 @@
+/*Default values for light mode*/
+:root {
+    --background-color: #f9dffd;
+    --title-color: #3b74ac;
+    --text-color: #000000;
+}
+
+body{
+    background-color: var(--background-color);
+    transition: background-color 2s ease;
+}
+
+h1{
+    color: var(--title-color);
+    text-align: center;
+    font-style: italic;
+}
+
+#pages .nav-link{
+    color: var(--text-color);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 18px;
+    transition: background-color 2s ease;
+}
+
+#salonName{
+    color: #000000;
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: var(--text-color)
+}
+
+#serviceDescription{
+    color: var(--text-color);
+    font-weight: bold;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 18px;
+    line-height: 40px;
+    font-style: italic;
+}
+
+#salonInfo{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 20px;
+    color: var(--text-color);
+}
+
+#servicesForm{
+    background-color: var(--background-color);
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 900px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+    font-size: 16px;
+    line-height: 20px;
+    color: var(--text-color);
+}
+
+/*Values for dark mode*/
+.dark-mode{
+    --background-color:#5d205e;
+    --title-color: #f9dffd;
+    --text-color: #f9dffd;
+}

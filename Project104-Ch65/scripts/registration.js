@@ -36,7 +36,7 @@ let pet5 = new Pet("Kovu", 5, "Male", "Grooming", "Frenchie");
 let pet6 = new Pet("Daisy", 7, "Female", "Spa Treatment", "Shitzu");
 
 
-let petsList = [pet1, pet2, pet3, pet4, pet5, pet6];
+//let petsList = [pet1, pet2, pet3, pet4, pet5, pet6];
 
 
 function displayPets(){
@@ -51,3 +51,27 @@ function displayPets(){
 }
 
 displayPets()
+
+
+
+
+
+
+function displayRow() {
+    // Use the information - Create the row on the table
+    const row = document.createElement("tr");
+
+    // Define the content of the row
+    row.innerHTML = `
+        <td>${newPet.name}</td>
+        <td>${newPet.age}</td>
+        <td>${newPet.gender}</td>
+        <td>${newPet.service}</td>
+        <td>${newPet.breed}</td>
+        <td> <button class="btn btn-danger">Delete</button> </td>
+    `;
+
+    return row;
+}
+
+

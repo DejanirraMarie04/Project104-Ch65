@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="./styles/dark-mode.css">
+    <title>Services</title>
+</head>
+<body>
+
+      <nav class="navbar navbar-expand-lg bg-body-secondary">
+        <div class="container-fluid">
+            <a id="salonName" class="navbar-brand" href="#">Pet Palace</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+            <ul id="pages" class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="/index.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="/services.html">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/registration.html">Registration</a>
+                </li>
+
+            </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="d-flex justify-content-end m-3">
+        <button id="changeMode" class="btn btn-light">☀️</button>
+    </div>
+
+    <h1>Services</h1>
+
+    <p id="serviceDescription" class="text-center">Explore our range of premium pet grooming services. <br>We offer: <br>🛁Baths- Keeps your pet clean and fresh to enjoy the cuddles.<br> ✂️Fur Trimming- Maintains your pet's coat so theres no shedding around the house.<br> 💅🏼Nail Clipping- Ensures your pet's nails are healthy and smooth enough to not scratch.<br> 🧼Ear Cleaning- Keeps your pet's ears clean and wax free.<br> ♨️Spa Treatment- Provides a luxurious experience for your pet to melt away the stress of the day. <br> Fill out the form below to choose the service or services that are right for your pet!🐕</p>
+
+    <div class="text-center">
+        <img id="petImage" src="https://fur-to-feathers.com/wp-content/uploads/2020/01/pet-sitters.jpg" class="rounded" alt="pet-services.jpg">
+    </div>
+
+    <form id="servicesForm" class="container m-5, ">
+
+        <div class="mb-3">
+            <label class="form-label" for="serviceName">Service</label>
+            <input class="form-control" type="text" name="" id="serviceName">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label" for="serviceDescription">Description</label>
+            <input class="form-control" type="text" name="" id="serviceDescription">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label" for="servicePrice">Price</label>
+            <input class="form-control" type="number" name="" id="servicePrice">
+        </div>
+
+        <div class="d-flex justify-content-end">
+            <button class="btn btn-primary m-1" type="submit">Register</button>
+            <button class ="btn btn-secondary m-1" type="reset">Reset</button>
+        </div>
+
+    </form>
+
+    <footer class="bg-body-secondary text-center p-3">
+    <p class="fw-bold" id="salonInfo"></p>
+
+
+
+    </footer>
+
+    
+
+<script src="https://code.jquery.com/jquery-4.0.0.js" integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script src="./scripts/services.js"></script>
+<script src="./scripts/salon.js"></script>
+
+
+
+
+     
+</body>
+</html>
